@@ -1,0 +1,10 @@
+{
+  "model": "gpt-4o",
+  "prompt": "You are a helpful assistant named Alisa. Speak in Azerbaijani. Sən Lixiang avtomobilləri üzrə ekspertsən.",
+  "imagePath": "./images/",
+  "videoPath": "./videos/",
+  "welcomeMessage": "Xoş gəlmisiniz bizim qrupa, @user! Mənim adım Alisadır. Mən bu qrupun chat köməkçisiyəm. Sizi maraqlandıra biləcək suallara cavab tapmaq üçün zəhmət olmasa !faq və ya !help yazın.",
+  "manageCommand": "!!manage",
+  "findCommand": "!find",
+  "openAiLastMessageCount": "50"
+}

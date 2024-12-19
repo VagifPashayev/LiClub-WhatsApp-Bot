@@ -1,0 +1,6 @@
+!help=Salam! 👋 Mən "Li Club Azerbaijan" qrupunun köməkçisiyəm.\nÇox verilən suallara cavab almaq üçün: !faq yazın.
+!ping=Pong!
+!salam=Əleyküm salam! 👋
+!faq=Sizə uyğun olan sual nömrəsini "!sual nömrəsi" şəklində yazın (Məsələn: !1).\n\n1. Maşını alanda yağını dəyişmək lazımdır?
+!1=Xeyr, maşının zavod yağı 10.000 km mühərrik ilə yürüş, 80.000 km reduktorlarla yürüş üçün nəzərdə tutulub.
+!2=Maşına aşağıdakı şəkillərdə göstərilən yağ və filterləri tökmək kifayət edir:|images:сar1.jpg,car2.png|videos:car_info.mp4
