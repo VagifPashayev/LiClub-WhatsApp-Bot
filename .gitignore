@@ -1,0 +1,5 @@
+node_modules/
+.env
+vehicles.txt
+.wa-automate/
+*.session
